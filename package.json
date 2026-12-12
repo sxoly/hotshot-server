@@ -1,0 +1,15 @@
+{
+  "name": "hopshot-server",
+  "version": "1.0.0",
+  "description": "Private lobby server for Hopshot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
